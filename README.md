@@ -4,9 +4,7 @@ A Flutter app for tracking internship applications, from applied to offer.
 
 \## Screenshots
 
-
-
-<img src="screenshots/home.jpg" width="250"> <img src="screenshots/form.jpg" width="250"> <img src="screenshots/dashboard.jpg" width="250">
+<img src="screenshots/home.jpeg" width="250"> <img src="screenshots/form.jpeg" width="250"> <img src="screenshots/dashboard.jpeg" width="250">
 
 ## Features
 
